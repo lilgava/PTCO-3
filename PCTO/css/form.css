@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+
+}
+
+:root {
+    --gradient: linear-gradient(45deg, rgb(255, 119, 77),rgb(255, 98, 66),rgb(255, 51, 0),rgb(255, 109, 31),rgb(255, 87, 36));
+    --glass-bg: rgb(255, 184, 77);
+    --border: 1px solid rgba(255, 51, 0);
+    --shadow: 0 8px 32px 0 rgba(255, 51, 0);
+}
+
+body {
+    background: rgb(255, 220, 128);
+    min-height: 120vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    background-image: url("/img/sfondo1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+h1{
+    font-size: 3rem;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    padding: 1rem;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 1000px;
+    margin: 0 auto;
+    padding: 1rem;
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    gap: 0;
+}
+
+label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #272727;
+    margin: 10px;
+}
+
+input[type="text"],input[type="email"],input[type="number"]{
+    width: 70%;
+    padding: 0.3rem;
+    border-radius: 0.5rem;
+    border: var(--border);
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    font-size: 1.2rem;
+    color: #000;
+    height: 55px;
+}
+
+input[type="text"]:focus,input[type="email"]:focus,input[type="number"]:focus{
+    outline: none;
+    border: 2px solid var(--gradient);
+    box-shadow: 0 0 5px var(--gradient);
+    transition: all 0.3s ease-in-out;
+}
+
+button[type="submit"]{
+    width: 70%;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border: none;
+    background: var(--gradient);
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+button[type="submit"]:hover{
+    background: var(--gradient);
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+input[type="radio"]{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+input[type="radio"]:checked{
+    background: var(--gradient);
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+input[type="checkbox"]:checked{
+    background: var(--gradient);
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+input[type="password"]{
+    width: 70%;
+    padding: 0.3rem;
+    border-radius: 0.5rem;
+    border: var(--border);
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    font-size: 1.2rem;
+    color: #000;
+    height: 55px;
+}
+
+input[type="password"]:focus{
+    outline: none;
+    border: 2px solid var(--gradient);
+    box-shadow: 0 0 5px var(--gradient);
+    transition: all 0.3s ease-in-out;
+}
+p{
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #272727;
+    margin: 10px;
+}
+a{
+    text-decoration: none;
+    color: #000;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+a:hover{
+    background: var(--gradient);
+    padding: 0.2rem;
+    border-radius: 7px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    transition: all 0.3s ease-in-out;
+}
